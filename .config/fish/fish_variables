@@ -1,0 +1,18 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR __fish_initialized:4300
+SETUVAR fish_color_autosuggestion:\x1d
+SETUVAR fish_color_command:\x1d
+SETUVAR fish_color_comment:\x1d
+SETUVAR fish_color_end:\x1d
+SETUVAR fish_color_error:\x1d
+SETUVAR fish_color_escape:\x1d
+SETUVAR fish_color_normal:\x1d
+SETUVAR fish_color_operator:\x1d
+SETUVAR fish_color_param:\x1d
+SETUVAR fish_color_quote:\x1d
+SETUVAR fish_color_redirection:\x1d
+SETUVAR fish_color_search_match:\x2d\x2dbackground\x3d\x234c4c4c
+SETUVAR fish_color_selection:\x2d\x2dbackground\x3d\x234c4c4c
+SETUVAR fish_greeting:
+SETUVAR fish_user_paths:/home/nio/\x2elocal/bin

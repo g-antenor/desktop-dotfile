@@ -1,0 +1,55 @@
+# --- MANAGER (Navegação Central) ---
+[manager]
+# Cor do caminho no topo
+cwd = { fg = "#8aabac", italic = true }
+
+# O CURSOR (Onde você está parado)
+# Alterado: bg agora é Cyan Mountain para sumir com o branco
+hovered         = { fg = "#0f0f0f", bg = "#8aabac", bold = true }
+
+# O CURSOR NA PAINEL DE PREVIEW (Direita)
+preview_hovered = { fg = "#0f0f0f", bg = "#8aabac",  bold = true }
+
+# ARQUIVOS MARCADOS (Seleção com 'Space')
+# Alterado: bg agora é Verde Mountain para diferenciar do cursor
+marked          = { fg = "#0f0f0f", bg = "#8aac8b", bold = true }
+
+# --- SELECTION (Área de Seleção Visual) ---
+[selection]
+# Este campo é crucial para versões novas: ele mata o fundo branco ao selecionar vários
+style = { fg = "#0f0f0f", bg = "#8aac8b" }
+
+# --- STATUS BAR (Barra Inferior) ---
+[status]
+separator_open  = ""
+separator_close = ""
+separator_style = { fg = "#4c4c4c", bg = "#4c4c4c" }
+
+# Cores dos Modos (Lingueta no canto inferior esquerdo)
+mode_normal = { fg = "#0f0f0f", bg = "#cacaca", bold = true }
+mode_select = { fg = "#0f0f0f", bg = "#8aabac", bold = true }
+mode_unset  = { fg = "#0f0f0f", bg = "#ac8a8c", bold = true }
+
+# --- FILETYPE (Cores das Pastas e Arquivos) ---
+[filetype]
+rules = [
+    # FORÇAR PASTAS (Corrigindo o problema das pastas brancas)
+    { name = "*/", fg = "#8aabac" },
+    { mime = "directory", fg = "#8aabac" },
+
+    # Cores por Extensão (Paleta Mountain)
+    { name = "*.md", fg = "#8aac8b" }, # Verde
+    { name = "*.py", fg = "#8aabac" }, # Cyan
+    { name = "*.js", fg = "#8aabac" }, # Cyan
+    { name = "*.sh", fg = "#8aac8b" }, # Verde
+    
+    # Fallback (Arquivos comuns)
+    { name = "*", fg = "#cacaca" }
+]
+
+# --- HELP & INPUT (Menus e popups) ---
+[input]
+border   = { fg = "#8aabac" }
+title    = { fg = "#8aabac" }
+value    = { fg = "#cacaca" }
+selected = { bg = "#4c4c4c" }

@@ -1,0 +1,51 @@
+# ══════════════════════════════════════════════════════════════════
+#  appearance — ~/.config/i3/settings/appearance
+# ══════════════════════════════════════════════════════════════════
+
+
+# ── Modo escuro GTK ───────────────────────────────────────────────
+exec --no-startup-id gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
+
+
+# ══════════════════════════════════════════════════════════════════
+#  BORDAS DAS JANELAS
+# ══════════════════════════════════════════════════════════════════
+
+default_border pixel 2
+default_floating_border pixel 2
+hide_edge_borders smart
+
+
+# ══════════════════════════════════════════════════════════════════
+#  ESPAÇAMENTO (gaps)
+# ══════════════════════════════════════════════════════════════════
+
+gaps inner 0
+gaps outer 0 
+gaps top   0
+smart_gaps on
+
+
+# ══════════════════════════════════════════════════════════════════
+#  CORES DAS BORDAS — monocromático
+# ══════════════════════════════════════════════════════════════════
+
+client.focused          #3b3b3b  #1a1a1a  #ffffff  #3b3b3b  #3b3b3b
+client.focused_inactive #1a1a1a  #1a1a1a  #888888  #1a1a1a  #1a1a1a
+client.unfocused        #1a1a1a  #1a1a1a  #444444  #1a1a1a  #1a1a1a
+client.urgent           #cc2222  #1a1a1a  #ffffff  #cc2222  #cc2222
+
+
+# ══════════════════════════════════════════════════════════════════
+#  POLYBAR — substitui a barra nativa do i3
+# ══════════════════════════════════════════════════════════════════
+
+exec_always --no-startup-id ~/.config/polybar/launch.sh
+
+
+# ══════════════════════════════════════════════════════════════════
+#  JANELAS FLUTUANTES — popups dos módulos da barra
+# ══════════════════════════════════════════════════════════════════
+
+for_window [class="floating_monitor"]  floating enable, resize set 1200 700, move position center
+for_window [class="floating_calendar"] floating enable, resize set 320 180,  move position center

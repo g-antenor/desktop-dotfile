@@ -1,0 +1,6 @@
+# Configuração de Workspaces em monitores (Exemplo)
+workspace $ws1 output HDMI-0
+workspace $ws2 output DVI-D-0
+
+# Você pode adicionar comandos do xrandr aqui se necessário
+exec --no-startup-id xrandr --output DVI-D-1 --primary --mode 1920x1080 --pos 0x0 --output HDMI-1 --mode 1920x1080 --pos 1920x0

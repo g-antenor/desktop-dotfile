@@ -1,0 +1,14 @@
+# Desativa a linha nova no início do prompt
+add_newline = true 
+
+[character]
+success_symbol = "[➜](bold red)"
+error_symbol = "[➜](bold white)"
+
+[directory]
+style = "bold white"
+
+[git_branch]
+symbol = " "
+style = "bold red"
+

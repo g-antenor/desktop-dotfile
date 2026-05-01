@@ -1,0 +1,73 @@
+# ══════════════════════════════════════════════════════════════════
+#  i3 config — ~/.config/i3/config
+#  Arquivo principal: variáveis, autostart, aparência, workspaces
+#
+#  Binds separadas em:  ~/.config/i3/binds
+#  Incluído via: include ~/.config/i3/binds  (última linha)
+# ══════════════════════════════════════════════════════════════════
+
+
+# ── Mod key ───────────────────────────────────────────────────────
+set $mod Mod4
+
+# ── Fonte ─────────────────────────────────────────────────────────
+font pango:monospace 8
+
+
+# ══════════════════════════════════════════════════════════════════
+#  VARIÁVEIS GLOBAIS
+# ══════════════════════════════════════════════════════════════════
+
+# Workspaces
+set $ws1  "1"
+set $ws2  "2"
+set $ws3  "3"
+set $ws4  "4"
+set $ws5  "5"
+set $ws6  "6"
+set $ws7  "7"
+set $ws8  "8"
+set $ws9  "9"
+set $ws10 "10"
+
+# Atalho para refresh da barra de status
+set $refresh_i3status killall -SIGUSR1 i3status
+
+
+# ══════════════════════════════════════════════════════════════════
+#  APARÊNCIA
+# ══════════════════════════════════════════════════════════════════
+
+# Arrastar janelas flutuantes com Mod+LMB
+floating_modifier $mod
+
+# Arrastar janelas tiling pela barra de título
+tiling_drag modifier titlebar
+
+
+# ══════════════════════════════════════════════════════════════════
+#  AUTOSTART
+# ══════════════════════════════════════════════════════════════════
+
+exec --no-startup-id dex --autostart --environment i3
+exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
+exec --no-startup-id gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
+exec --no-startup-id nm-applet
+exec --no-startup-id dunst
+exec --no-startup-id sleep 3 && /usr/bin/greenclip daemon 
+exec --no-startup-id xsetroot -cursor_name left_ptr
+exec --no-startup-id feh --bg-scale Downloads/wp1825941-los-angeles-wallpapers.jpg
+
+for_window [class="mpv"] floating enable, border pixel 2, move position center
+for_window [class="^Steam$" title="^Friends List$"] floating enable
+for_window [class="^Steam$" title="Steam - News"] floating enable
+for_window [class="^Steam$" title=".* - Chat"] floating enable
+for_window [class="^Steam$" title="^Settings$"] floating enable
+for_window [class="weston"] floating enable, border normal, move position center
+
+# ══════════════════════════════════════════════════════════════════
+#  BINDS — carregado do arquivo separado
+# ══════════════════════════════════════════════════════════════════
+include ~/.config/i3/settings/appearance  
+include ~/.config/i3/settings/binds
+include ~/.config/i3/settings/monitors
