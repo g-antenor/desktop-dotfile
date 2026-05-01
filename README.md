@@ -1,6 +1,6 @@
 # dotfiles
 
-![preview](losangeles.jpg)
+![preview](./.config/wallpaper/los-angeles.jpg)
 
 Dark, minimal rice for Arch Linux + i3. **Mountain** color palette — muted tones, monochromatic borders, no distractions.
 

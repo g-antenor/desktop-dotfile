@@ -56,7 +56,7 @@ exec --no-startup-id nm-applet
 exec --no-startup-id dunst
 exec --no-startup-id sleep 3 && /usr/bin/greenclip daemon 
 exec --no-startup-id xsetroot -cursor_name left_ptr
-exec --no-startup-id feh --bg-scale Downloads/wp1825941-los-angeles-wallpapers.jpg
+exec --no-startup-id feh --bg-scale Downloads/los-angeles.jpg
 
 for_window [class="mpv"] floating enable, border pixel 2, move position center
 for_window [class="^Steam$" title="^Friends List$"] floating enable
